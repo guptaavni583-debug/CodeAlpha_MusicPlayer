@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="player-container">
+        <audio id="audio" src=""></audio>
+
+        <div class="img-container">
+            <img src="https://picsum.photos/250" alt="album-art" id="cover">
+        </div>
+        <h2 id="title">Song Title</h2>
+        <h3 id="artist">Artist Name</h3>
+
+        <div class="progress-container" id="progress-container">
+            <div class="progress" id="progress"></div>
+        </div>
+
+        <div class="navigation">
+            <button id="prev" class="action-btn">⏮</button>
+            <button id="play" class="action-btn action-btn-big">▶</button>
+            <button id="next" class="action-btn">⏭</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
